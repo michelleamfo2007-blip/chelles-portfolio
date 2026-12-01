@@ -21,7 +21,7 @@ export const ProjectCard = ({ title, description, link, tags, index }: Props) =>
 
       <div className="relative z-10 flex items-start justify-between gap-4 mb-8">
         <div className="text-[10px] uppercase tracking-[0.2em] text-pink-600 font-mono font-semibold">
-          {tags.slice(0, 3).join(" · ")}
+          {tags.slice(0, 4).join(" · ")}
         </div>
         {num && (
           <span className="font-mono text-xs text-pink-300 tabular-nums group-hover:text-pink-600 transition-colors">
