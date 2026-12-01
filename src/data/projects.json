@@ -29,6 +29,13 @@
       "featured": true
     },
     {
+      "title": "Margel Group",
+      "description": "An internal operating platform for the group and its businesses—finance, people, and operations under one organisation, with role-based access for leadership and managers.",
+      "link": "www.margelgroup.com",
+      "tags": ["Platform", "Operations", "Dashboard"],
+      "featured": false
+    },
+    {
       "title": "Journee Suites",
       "description": "A luxury boutique stay showcase featuring an immersive 360° virtual tour and premium architectural storytelling.",
       "link": "journee-suites.vercel.app",
