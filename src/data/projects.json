@@ -5,42 +5,54 @@
       "description": "A premium menswear e-commerce store based in Accra—considered cuts, modern luxury, and a refined shopping experience.",
       "link": "noirmen.online",
       "tags": ["E-commerce", "Fashion", "Store"],
-      "featured": true
+      "featured": true,
+      "preview": "/projects/noir-men.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "SmartAttend",
       "description": "A GPS attendance platform for modern campuses—landing page plus mobile app with dynamic QR check-in, geofencing, and a web dashboard for lecturers and admins.",
       "link": "www.smartattend.co",
       "tags": ["Landing Page", "Mobile App", "GPS"],
-      "featured": true
+      "featured": true,
+      "preview": "/projects/smartattend.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "KlarElle",
       "description": "An elegant e-commerce store for occasion dresses and evening gowns, built for a refined shopping experience.",
       "link": "www.klarelle.store",
       "tags": ["E-commerce", "Fashion", "Store"],
-      "featured": true
+      "featured": true,
+      "preview": "/projects/klarelle.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "Shopora",
       "description": "An all-in-one e-commerce platform for modern sellers—bring your own payment gateway, keep 100% of revenue, and automate operations.",
       "link": "shopora.space",
       "tags": ["E-commerce", "SaaS", "Platform", "App"],
-      "featured": true
+      "featured": true,
+      "preview": "/projects/shopora.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "Margel Group",
       "description": "An internal operating platform for the group and its businesses—finance, people, and operations under one organisation, with role-based access for leadership and managers.",
       "link": "www.margelgroup.com",
       "tags": ["Platform", "Operations", "Dashboard"],
-      "featured": false
+      "featured": false,
+      "preview": "/projects/margel-group.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "Journee Suites",
       "description": "A luxury boutique stay showcase featuring an immersive 360° virtual tour and premium architectural storytelling.",
       "link": "journee-suites.vercel.app",
       "tags": ["Next.js", "Tailwind CSS", "360° Tour"],
-      "featured": false
+      "featured": false,
+      "preview": "/projects/journee-suites.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "Dev with Mercedes Portfolio",
@@ -54,21 +66,27 @@
       "description": "A cultural heritage portal designed to preserve and showcase the linguistic and historical legacy of the Guan people.",
       "link": "guan-web.vercel.app",
       "tags": ["React", "Motion", "Architecture"],
-      "featured": false
+      "featured": false,
+      "preview": "/projects/guan-web.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "Sip and Bite",
       "description": "A comprehensive food and beverage discovery platform with seamless ordering and discovery features.",
       "link": "www.sipandbite.site",
       "tags": ["React", "Vite", "Tailwind"],
-      "featured": false
+      "featured": false,
+      "preview": "/projects/sip-and-bite.jpg",
+      "mockup": "desktop"
     },
     {
       "title": "Bridge View Pharmacy",
       "description": "Modern pharmaceutical portal focused on accessibility, prescription management, and healthcare education.",
       "link": "bridge-view-pharmacy.vercel.app",
       "tags": ["Next.js", "Firebase", "Design"],
-      "featured": false
+      "featured": false,
+      "preview": "/projects/bridge-view-pharmacy.jpg",
+      "mockup": "desktop"
     }
   ]
 }

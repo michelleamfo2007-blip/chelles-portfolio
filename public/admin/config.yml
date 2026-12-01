@@ -47,3 +47,14 @@ collections:
                 widget: boolean
                 default: false
                 required: false
+              - label: Preview image
+                name: preview
+                widget: string
+                required: false
+                hint: "Path under public, e.g. /projects/shopora.jpg"
+              - label: Mockup frame
+                name: mockup
+                widget: select
+                required: false
+                options: ["desktop", "phone"]
+                default: desktop
