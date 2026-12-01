@@ -50,9 +50,9 @@
       "featured": false
     },
     {
-      "title": "Sip Bite App",
+      "title": "Sip and Bite",
       "description": "A comprehensive food and beverage discovery platform with seamless ordering and discovery features.",
-      "link": "sip-bite-app.vercel.app",
+      "link": "www.sipandbite.site",
       "tags": ["React", "Vite", "Tailwind"],
       "featured": false
     },
